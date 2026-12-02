@@ -1,7 +1,6 @@
-Hello!
+Hello, my name is Gonçalo and I'm a Portuguese developer.
 
-My name is Gonçalo and I am a Software Developer.
+This is my blog, where I write about topics that catch my interest.
 
-I am proficient in Python and an advanced Golang and Java developer.
-
-Currently I am interested in **nix** (and nixOS) and **k8s** and also curious about Elixir, Kotlin and Rust.
+History fascinates me too, so I try to pack some of my posts with references and links.
+Some other posts is just me documenting some cool commands! 

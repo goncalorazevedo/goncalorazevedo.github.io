@@ -55,7 +55,7 @@ export const navBarConfig: NavBarConfig = {
 export const profileConfig: ProfileConfig = {
 	avatar: "https://github.com/goncalorazevedo.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "Gonçalo Azevedo",
-	bio: "Software developer. Python, Go, Java; curious about nix, k8s, Kotlin and Rust.",
+	bio: "",
 	links: [
 		{
 			name: "GitHub",
